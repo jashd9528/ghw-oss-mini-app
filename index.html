@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tip &amp; Split Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Tip &amp; Split Calculator</h1>
+  <p class="sub">A tiny open source mini app for MLH Global Hack Week: Open Source Week.</p>
+  <form id="f" autocomplete="off">
+    <label>Bill amount ($)
+      <input id="bill" type="number" min="0" step="0.01" value="50" inputmode="decimal">
+    </label>
+    <label>Tip: <output id="tipLabel">18</output>%
+      <input id="tip" type="range" min="0" max="40" step="1" value="18">
+    </label>
+    <label>People
+      <input id="people" type="number" min="1" step="1" value="2" inputmode="numeric">
+    </label>
+    <label class="row"><input id="round" type="checkbox"> Round each share up to the next whole dollar</label>
+  </form>
+  <dl id="out">
+    <div><dt>Tip</dt><dd id="tipAmt">$0.00</dd></div>
+    <div><dt>Total</dt><dd id="total">$0.00</dd></div>
+    <div><dt>Per person</dt><dd id="share">$0.00</dd></div>
+  </dl>
+  <p id="err" role="alert"></p>
+  <footer><a href="https://github.com/jashd9528/ghw-oss-mini-app">Source on GitHub</a> · MIT License</footer>
+</main>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

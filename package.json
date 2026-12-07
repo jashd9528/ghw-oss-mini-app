@@ -1,0 +1,8 @@
+{
+  "name": "ghw-oss-mini-app",
+  "version": "1.0.0",
+  "description": "Tip & Split Calculator - a tiny static web app built for MLH Global Hack Week: Open Source Week",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/calc.test.js" },
+  "repository": { "type": "git", "url": "https://github.com/jashd9528/ghw-oss-mini-app.git" }
+}
